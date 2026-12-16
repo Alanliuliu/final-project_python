@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+openclip.npz
+
+# 如果不想上传原始数据，取消注释下一行
+# data.csv
+
+# 如果不想上传演示图片和参考数据，取消下面两行注释
+# demo_data/images/
+# demo_data/reference.npz
